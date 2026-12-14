@@ -57,7 +57,34 @@ def main():
                 members = [i for i in z.infolist() if not i.is_dir()]
                 parts = [(i,PurePosixPath(i.filename.replace(chr(92),"/"))) for i in members]
                 item["files"] = len(members)
-                check(len(members) == expected_count, filename + ": unexpected file count")
+                # The collector adds one manifest to each archive, plus an
+                # environment snapshot to the code/results archive.
+                auxiliary = {"collection_manifest.json"}
+                if filename.startswith("01"):
+                    auxiliary.add("environment_snapshot.json")
+                names = {str(n) for _,n in parts}
+                check(auxiliary <= names, filename + ": missing collection metadata")
+                payload = names - auxiliary
+                item["research_files"] = len(payload)
+                item["metadata_files"] = sorted(names & auxiliary)
+                check(len(payload) == expected_count, filename + ": unexpected research file count")
+                collection = json.loads(z.read("collection_manifest.json"))
+                entries = collection["files"]
+                expected = {e["path"]:e for e in entries}
+                check(not collection["missing"], filename + ": collector reported missing files")
+                check(len(entries) == len(expected) == expected_count, filename + ": unexpected collection manifest count")
+                check(set(expected) == payload, filename + ": collection manifest membership differs")
+                checked = 0
+                for name, entry in expected.items():
+                    if name not in payload:
+                        continue
+                    info = z.getinfo(name)
+                    check(info.file_size == entry["bytes"], filename + ": size mismatch " + name)
+                    with z.open(info) as stream:
+                        digest = sha(stream)
+                    check(digest == entry["sha256"], filename + ": SHA-256 mismatch " + name)
+                    checked += 1
+                item["research_file_hashes_checked"] = checked
                 check(len({str(n) for _,n in parts}) == len(parts), filename + ": duplicate member paths")
                 bad = z.testzip()
                 check(bad is None, filename + ": CRC failed for " + str(bad))

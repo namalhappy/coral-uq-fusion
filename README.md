@@ -4,7 +4,7 @@ Companion repository for **Uncertainty-Guided Fusion of a CNN and a Self-Supervi
 
 Palika Wannawilai, Takashi Nakamura, Namal Rathnayake.
 
-**Status: private release preparation.** Original analysis scripts, data, checkpoints and exact software environment are pending import and verification. No DOI has been assigned.
+**Status: private release preparation.** Original analysis scripts, fixed split and archived numerical results have been imported. Dataset and checkpoint archives are staged locally; integrity checks, redistribution permissions, exact environment recovery and fresh inference remain pending. No DOI has been assigned.
 
 ## Study
 

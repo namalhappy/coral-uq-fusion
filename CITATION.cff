@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific archive DOI when it becomes available."
+title: "Uncertainty-Guided Fusion of a CNN and a Self-Supervised Vision Foundation Model for UAV Coral-Reef Benthic Segmentation"
+type: software
+authors:
+  - family-names: Wannawilai
+    given-names: Palika
+  - family-names: Nakamura
+    given-names: Takashi
+  - family-names: Rathnayake
+    given-names: Namal
+repository-code: "https://github.com/namalhappy/coral-uq-fusion"

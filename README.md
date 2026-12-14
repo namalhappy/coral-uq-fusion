@@ -4,7 +4,7 @@ Companion repository for **Uncertainty-Guided Fusion of a CNN and a Self-Supervi
 
 Palika Wannawilai, Takashi Nakamura, Namal Rathnayake.
 
-**Status: private release preparation.** Original analysis scripts, fixed split and archived numerical results have been imported. Dataset and checkpoint archives passed integrity checks; frozen-checkpoint GPU inference and cached headline metrics have been reproduced. Redistribution permissions, full environment export and remaining figure/analysis verification are pending. No DOI has been assigned.
+**Status: private release preparation.** Original analysis scripts, fixed split and archived numerical results have been imported. Dataset and checkpoint archives passed integrity checks; frozen-checkpoint GPU inference and cached headline metrics have been reproduced. Redistribution permissions, remaining figure/analysis verification are pending. Full reproduction environment exports are recorded under environment/. Zenodo draft DOI reserved by the depositor: 10.5281/zenodo.25198412 (not published or verified as publicly resolvable).
 
 ## Study
 
@@ -32,4 +32,4 @@ All four headline mIoUs were reproduced to four decimal places with the original
 
 ## Release
 
-See [release checklist](docs/release-checklist.md) and [dataset documentation](data/README.md). See the fresh inference audit for tested commands and direct package versions. Permanent archive links are pending. Redistribution of imagery, annotations and third-party weights requires appropriate permissions. License selection is pending author approval.
+See [release checklist](docs/release-checklist.md) and [dataset documentation](data/README.md). See the fresh inference audit for tested commands and direct package versions. The reserved Zenodo draft DOI is 10.5281/zenodo.25198412; public access remains pending. Redistribution of imagery, annotations and third-party weights requires appropriate permissions. License selection is pending author approval.

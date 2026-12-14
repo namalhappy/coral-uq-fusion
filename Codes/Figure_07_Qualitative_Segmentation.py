@@ -105,38 +105,26 @@ def load_data():
     return df
 
 
+# Frozen to the original publication selection (not reselected on a new GPU).
+PUBLICATION_CASE_IDS = ("BA_tile_0025", "CO_tile_0019", "MX_tile_0086")
+
+
 def select_representative_cases(df):
     selected = []
-
-    for zone in sorted(df["zone"].unique(), key=zone_sort_key):
-        group = df[df["zone"] == zone].copy()
-
+    for sid in PUBLICATION_CASE_IDS:
+        matches = df[df["sample_id"] == sid]
+        if len(matches) != 1:
+            raise RuntimeError(f"Expected exactly one held-out case {sid}")
+        row = matches.iloc[0].copy()
+        group = df[df["zone"] == row["zone"]]
         median = group["uq_fusion_mIoU"].median()
-        group["distance_to_median"] = (
-            group["uq_fusion_mIoU"] - median
-        ).abs()
-
-        group = group.sort_values(
-            ["distance_to_median", "sample_id"]
-        )
-
-        row = group.iloc[0].copy()
         row["zone_median_uq_mIoU"] = median
+        row["distance_to_median"] = abs(row["uq_fusion_mIoU"] - median)
         selected.append(row)
-
     selected = pd.DataFrame(selected)
-
-    if len(selected) != 3:
-        raise RuntimeError(
-            f"Expected 3 zones, found {len(selected)}:\n"
-            f"{selected['zone'].tolist()}"
-        )
-
-    selected.to_csv(
-        OUT_DIR / "Figure_07_Selected_Cases.csv",
-        index=False,
-    )
-
+    if selected["zone"].nunique() != 3:
+        raise RuntimeError("Publication cases must represent three distinct zones")
+    selected.to_csv(OUT_DIR / "Figure_07_Selected_Cases.csv", index=False)
     return selected
 
 

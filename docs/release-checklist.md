@@ -1,16 +1,18 @@
 # Release gates
 
-- [ ] Inventory original scripts, datasets, manifests, configs and checkpoints.
-- [ ] Confirm redistribution rights and licenses with coauthors; document third-party dependencies.
-- [ ] Preserve original splits, seed values, versions, pretrained model identity and weights access procedure.
-- [ ] Make paths portable without altering original analysis behavior.
-- [ ] Export dependency versions from the actual training environment.
-- [ ] Run independent evaluation using original frozen checkpoints and fixed split.
-- [ ] Match manuscript results, including class metrics, confusion matrices, uncertainty, fusion, boundary and interior analyses.
-- [ ] Verify figure/table generation and document exact commands.
-- [ ] Record checksums and archive all permitted data and artifacts.
-- [ ] Publish repository and tag v1.0.0; archive via Zenodo.
-- [ ] Verify public DOI and data download links without authentication.
-- [ ] Insert Data Availability statement in manuscript before references.
+- [x] Inventory collected original scripts, selected dataset, manifests and checkpoints.
+- [x] Preserve original tile partition, model identity and checkpoint hashes.
+- [x] Normalize principal analysis paths and document changes.
+- [x] Verify collected archives and reproduce headline metrics from cached predictions.
+- [x] Reproduce headline metrics by fresh inference with original frozen checkpoints.
+- [x] Export the successful reproduction environment (not the original training environment).
+- [x] Review 12 additional numerical tables and execute Figures 3–7.
+- [x] Reserve Zenodo draft DOI: 10.5281/zenodo.25198412.
+- [ ] Rerun Figure 7 with original fixed case IDs; visually inspect figures.
+- [ ] Review Figure 1–2 source materials and document manual/proprietary processing.
+- [ ] Confirm redistribution rights, applicable licenses and upstream notices; review files for private metadata.
+- [ ] Prepare final portable source archive, verify its contents, and publish authorized data and code.
+- [ ] Verify public DOI and download links without authentication.
+- [ ] Insert Data Availability statement before references.
 
-No gate is presumed complete.
+Full training equivalence was not tested. The incomplete exploratory E11 run is outside the manuscript scope.

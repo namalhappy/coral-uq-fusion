@@ -1,0 +1,15 @@
+{
+  "experiment": "E7_RGB_Lab_Gradient",
+  "components": [
+    "rgb",
+    "lab",
+    "gradient"
+  ],
+  "input_channels": 7,
+  "best_epoch": 30,
+  "best_val_mIoU": 0.6929553416826045,
+  "test_accuracy": 0.8828861678230823,
+  "test_mIoU": 0.7734374879100622,
+  "test_mDice": 0.8699729385050624,
+  "checkpoint": "Models/InputRepresentation_Selected276/E7_RGB_Lab_Gradient/best_model.pth"
+}

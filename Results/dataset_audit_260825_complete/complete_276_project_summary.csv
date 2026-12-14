@@ -1,0 +1,4 @@
+zone,project,rgb_images,complete_triplets,coral_positive_pixels,brown_algae_positive_pixels,sand_positive_pixels
+Brown_algae_zone,Brown_algae_Project,60,60,532523,5865293,1213800
+Coral_zone,Coral_Project,58,58,2662037,1133271,3557010
+Mixed_zone,Mixed_zone_Project,158,158,3057410,7159453,9816822

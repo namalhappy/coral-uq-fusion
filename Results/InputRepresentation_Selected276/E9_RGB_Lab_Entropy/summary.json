@@ -1,0 +1,15 @@
+{
+  "experiment": "E9_RGB_Lab_Entropy",
+  "components": [
+    "rgb",
+    "lab",
+    "entropy"
+  ],
+  "input_channels": 7,
+  "best_epoch": 30,
+  "best_val_mIoU": 0.6760003085057287,
+  "test_accuracy": 0.8842389938779446,
+  "test_mIoU": 0.7761753446933962,
+  "test_mDice": 0.8719001027519712,
+  "checkpoint": "Models/InputRepresentation_Selected276/E9_RGB_Lab_Entropy/best_model.pth"
+}

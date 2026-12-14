@@ -1,0 +1,31 @@
+{
+  "dataset": "data/Selected",
+  "split_file": "Results/ResNet34_Selected276/dataset_split.csv",
+  "samples": 276,
+  "train_samples": 220,
+  "val_samples": 28,
+  "test_samples": 28,
+  "seed": 42,
+  "model_id": "vit_small_patch16_dinov3.lvd1689m",
+  "out_indices": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "freeze_backbone": true,
+  "classes": [
+    "Coral",
+    "BrownAlgae",
+    "Sand"
+  ],
+  "ignore_index": 255,
+  "total_parameters": 22486051,
+  "trainable_parameters": 899875,
+  "best_epoch": 11,
+  "best_val_mIoU": 0.7108294141788564,
+  "test_pixel_accuracy": 0.8911954450515339,
+  "test_mIoU": 0.7898438709916586,
+  "test_mDice": 0.880854284769239,
+  "checkpoint": "Models/DINOv3_Selected276/best_dinov3_vits16_selected276.pth"
+}

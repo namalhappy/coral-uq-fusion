@@ -1,0 +1,6 @@
+**/predictions/
+**/expert_cache/
+**/*.npz
+Publication_Figures/*.png
+Publication_Figures/*.pdf
+Publication_Figures/*.svg

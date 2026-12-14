@@ -1,0 +1,16 @@
+{
+  "experiment": "E10_RGB_Lab_Gabor_Entropy",
+  "components": [
+    "rgb",
+    "lab",
+    "gabor",
+    "entropy"
+  ],
+  "input_channels": 11,
+  "best_epoch": 30,
+  "best_val_mIoU": 0.6734869469540948,
+  "test_accuracy": 0.8803212951599423,
+  "test_mIoU": 0.7685324863563382,
+  "test_mDice": 0.8667313378232055,
+  "checkpoint": "Models/InputRepresentation_Selected276/E10_RGB_Lab_Gabor_Entropy/best_model.pth"
+}

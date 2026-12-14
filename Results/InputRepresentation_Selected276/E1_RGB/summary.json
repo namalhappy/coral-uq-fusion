@@ -1,0 +1,13 @@
+{
+  "experiment": "E1_RGB",
+  "components": [
+    "rgb"
+  ],
+  "input_channels": 3,
+  "best_epoch": 21,
+  "best_val_mIoU": 0.6939479362242323,
+  "test_accuracy": 0.8895034872042176,
+  "test_mIoU": 0.7853715183104898,
+  "test_mDice": 0.8779831929814108,
+  "checkpoint": "Models/InputRepresentation_Selected276/E1_RGB/best_model.pth"
+}

@@ -1,0 +1,13 @@
+{
+  "experiment": "E3_HSV",
+  "components": [
+    "hsv"
+  ],
+  "input_channels": 3,
+  "best_epoch": 15,
+  "best_val_mIoU": 0.6853614144550789,
+  "test_accuracy": 0.8718556115551002,
+  "test_mIoU": 0.7556758731174101,
+  "test_mDice": 0.8583592915296547,
+  "checkpoint": "Models/InputRepresentation_Selected276/E3_HSV/best_model.pth"
+}

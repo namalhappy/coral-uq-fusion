@@ -1,0 +1,13 @@
+{
+  "experiment": "E4_nRGB",
+  "components": [
+    "nrgb"
+  ],
+  "input_channels": 3,
+  "best_epoch": 47,
+  "best_val_mIoU": 0.6844991229220678,
+  "test_accuracy": 0.8954005970309656,
+  "test_mIoU": 0.7949056365781096,
+  "test_mDice": 0.8842680613932384,
+  "checkpoint": "Models/InputRepresentation_Selected276/E4_nRGB/best_model.pth"
+}

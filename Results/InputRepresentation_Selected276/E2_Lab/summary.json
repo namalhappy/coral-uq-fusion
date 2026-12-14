@@ -1,0 +1,13 @@
+{
+  "experiment": "E2_Lab",
+  "components": [
+    "lab"
+  ],
+  "input_channels": 3,
+  "best_epoch": 35,
+  "best_val_mIoU": 0.6885972986149925,
+  "test_accuracy": 0.8960572022394762,
+  "test_mIoU": 0.7951977833111906,
+  "test_mDice": 0.884142957849885,
+  "checkpoint": "Models/InputRepresentation_Selected276/E2_Lab/best_model.pth"
+}

@@ -1,0 +1,14 @@
+{
+  "experiment": "E5_RGB_Lab",
+  "components": [
+    "rgb",
+    "lab"
+  ],
+  "input_channels": 6,
+  "best_epoch": 50,
+  "best_val_mIoU": 0.6968459799662104,
+  "test_accuracy": 0.9022477967742453,
+  "test_mIoU": 0.8052733012978656,
+  "test_mDice": 0.8905265160840464,
+  "checkpoint": "Models/InputRepresentation_Selected276/E5_RGB_Lab/best_model.pth"
+}

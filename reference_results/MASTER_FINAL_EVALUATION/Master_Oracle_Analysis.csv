@@ -1,0 +1,10 @@
+metric,value
+ResNet34_accuracy,0.900618894959479
+DINOv3_accuracy,0.891196130443192
+best_individual_accuracy,0.900618894959479
+oracle_accuracy,0.9348993070553258
+oracle_gain_over_best,0.03428041209584676
+disagreement_rate,0.08358598012172282
+oracle_recall_Coral,0.8948792515986381
+oracle_recall_BrownAlgae,0.9526904105152982
+oracle_recall_Sand,0.9401786813794019

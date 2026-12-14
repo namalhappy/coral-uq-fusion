@@ -1,0 +1,519 @@
+{
+  "files": [
+    {
+      "path": "Codes/Figure_03_Model_Complementarity.py",
+      "bytes": 6438,
+      "sha256": "3ab581cffa4fe586a1cf5e3b639984e11e02deb59a5bcbe271cccf237cf6c107"
+    },
+    {
+      "path": "Codes/Figure_04_Segmentation_Performance.py",
+      "bytes": 7777,
+      "sha256": "7f83cc62800026dc4dcb77bd0fbd525a833f4a49f44ac172bd038b6a111fafdf"
+    },
+    {
+      "path": "Codes/Figure_05_Uncertainty_Error_Relationship.py",
+      "bytes": 8255,
+      "sha256": "d1b07dbdff22eaf830f49b3c7e209af855638bee4b2aef79df7f86dd6581617c"
+    },
+    {
+      "path": "Codes/Figure_06_Confusion_Matrices.py",
+      "bytes": 7708,
+      "sha256": "b6047989fa534ca9d712690a37a3a1428eff773cfab7ba549e9fe045bd87cea5"
+    },
+    {
+      "path": "Codes/Figure_07_Qualitative_Segmentation.py",
+      "bytes": 9502,
+      "sha256": "b5cf00981b53a8be79955bf94acedf03f9a5548c8be2b055c8f0c46aec87f184"
+    },
+    {
+      "path": "Codes/Figure_08_Input_Representation_Ablation.py",
+      "bytes": 9529,
+      "sha256": "c467de85c6f3d79c8cb96e99a9ef6d079287c5c0ae91b28a5f7d02cbbf1cd181"
+    },
+    {
+      "path": "Codes/New folder (2)/Figure_02_Dataset_Representation.py",
+      "bytes": 21023,
+      "sha256": "aed57276185987066b189f3f9380ca4a2c05cbf6aec6aa3e7ad9526521f6bf9a"
+    },
+    {
+      "path": "Codes/New folder (2)/audit_complete_276_dataset.py",
+      "bytes": 19187,
+      "sha256": "b4c22f89119675785253d6e361f98659661f79c93cdad1e12d9600c790c2cb4a"
+    },
+    {
+      "path": "Codes/New folder (2)/check_dataset_260825.py",
+      "bytes": 14797,
+      "sha256": "d51c025849f819786bcd89fc18118e5ed73c8af03fbae1f95642106cd06d091d"
+    },
+    {
+      "path": "Codes/New folder (2)/find_annotation_structure.py",
+      "bytes": 4217,
+      "sha256": "a896afa92e56351b452566452f2a3b86935a165cfbd96df2a1455071495c357a"
+    },
+    {
+      "path": "Codes/create_selected_dataset.py",
+      "bytes": 9698,
+      "sha256": "8378f44bc7726d3665c7fcc00d1ea56f0e03dcc7d4334c7ee207862be263ceed"
+    },
+    {
+      "path": "Codes/master_final_evaluation.py",
+      "bytes": 31784,
+      "sha256": "41637ee2ab2848c674e111c0da23d67013c6f034e6796398402a66cdab4efe8b"
+    },
+    {
+      "path": "Codes/train_class_aware_gating_network.py",
+      "bytes": 24065,
+      "sha256": "33b764d9a7b7b284dda2704c81267852705c5c2f1d1f3812d4bf7f4a5a6f7f0b"
+    },
+    {
+      "path": "Codes/train_dinov3_selected.py",
+      "bytes": 17704,
+      "sha256": "5d0ccc86a9ea7ce448f578b0158022acf5479015e3a5b97af5630222f8286ed7"
+    },
+    {
+      "path": "Codes/train_input_representation_ablation.py",
+      "bytes": 20658,
+      "sha256": "7fcce34e0fd24b94157a21c16f7125c7502fe7d0bf1765b909c0887a6b631dc4"
+    },
+    {
+      "path": "Codes/train_unet_resnet34_selected.py",
+      "bytes": 14853,
+      "sha256": "edf454842fa1a100ec1e2a5bca7da4ec1eeb46b4b44f7a6c19f446fcaa911042"
+    },
+    {
+      "path": "Data/Selected/metadata/README.txt",
+      "bytes": 610,
+      "sha256": "e425f795400620a750163043bb5fde0eb876af82661774b6963864e4329772cf"
+    },
+    {
+      "path": "Data/Selected/metadata/class_summary.csv",
+      "bytes": 176,
+      "sha256": "e6757dcbc45627cd85ba90f904b8367ac17fe6edb1a82cd7b0932b6139cb47c8"
+    },
+    {
+      "path": "Data/Selected/metadata/dataset_manifest.csv",
+      "bytes": 300102,
+      "sha256": "027d8eee29fb10dbf0dc854b386b614b8fa94bd0db7eb434bf5e899e767d662e"
+    },
+    {
+      "path": "Data/Selected/metadata/overlap_summary.csv",
+      "bytes": 14557,
+      "sha256": "b9ae1e6dd87e4d9f1d181195ab46c6e6c8de8a26966797702df3310e222f480a"
+    },
+    {
+      "path": "Data/Selected/metadata/zone_summary.csv",
+      "bytes": 273,
+      "sha256": "ce29e8bfde3bdd6d80b10c4d4b4277c27b02ea229f39b1f1e98d0b6aa1512402"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/class_aware_gate_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "3dd9e4e393b178be2cc0a8e5537f10dea491545644c699608c4fa6628b87dc58"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/equal_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "6f62d13b66af1dcdd3e69de7325fd317e26d2735526125e69a55cb78a9cc8fa4"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/gate_validation_split.csv",
+      "bytes": 31024,
+      "sha256": "cc41bd8b5b824ec14fa2d3f5a5b6439f1db8905a7365018f151f70381dd503a1"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/gate_weight_summary.csv",
+      "bytes": 181,
+      "sha256": "5150ab5ff8307a8901285d84d1292a16c1901e5907b10e48b238e54cdaa24205"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/run_summary.json",
+      "bytes": 455,
+      "sha256": "dc515f3f637e842f1ba8f8db1e3a015077b6d6fb89df2a54fe159358a6d14305"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/test_class_metrics.csv",
+      "bytes": 687,
+      "sha256": "8062290f790037764d7481d54e2d1523edbfb47fe113f044e800b28c23bf8e96"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/test_overall_metrics.csv",
+      "bytes": 179,
+      "sha256": "1da52309bbde0a3c3c43de62a3fdd597024b8ef457a53c61b446cd8ca5367add"
+    },
+    {
+      "path": "Results/ClassAwareGate_Selected276/training_history.csv",
+      "bytes": 1444,
+      "sha256": "c4423d79cb91460897a1181ae4e69d337dabaa969f2f7a793ed3869aba80f080"
+    },
+    {
+      "path": "Results/DINOv3_Selected276/run_summary.json",
+      "bytes": 824,
+      "sha256": "1f24364c98efb115e7ae6b7bde0ddc2f13773bebcf4d5a974c4dc5d17dc4a228"
+    },
+    {
+      "path": "Results/DINOv3_Selected276/test_class_metrics.csv",
+      "bytes": 314,
+      "sha256": "b2aceca4056ddf3487b3bb053aaed02b60926d97686ac8645166caa78677d03b"
+    },
+    {
+      "path": "Results/DINOv3_Selected276/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "51dfacc33bb0554490b31e500c805cf697ea0a471c5795e38e501ce72859695d"
+    },
+    {
+      "path": "Results/DINOv3_Selected276/test_overall_metrics.csv",
+      "bytes": 102,
+      "sha256": "d4397bb5a8953381bd49855633b7d9524f2148947f3dd59c1a95722647d2b86a"
+    },
+    {
+      "path": "Results/DINOv3_Selected276/training_history.csv",
+      "bytes": 4322,
+      "sha256": "a91be80e71b63c8471f0e14749115720b3181a8d33298a92e1d97bf8262f279d"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E10_RGB_Lab_Gabor_Entropy/summary.json",
+      "bytes": 448,
+      "sha256": "a53009ab2f2de65af0a97540645d0453c37b31799df81b459c09330b62e47cd0"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E10_RGB_Lab_Gabor_Entropy/test_class_metrics.csv",
+      "bytes": 317,
+      "sha256": "a033c8ce06b81637c21ec8e4d8a29c81f4188c52e1424c8d18bb147b1e5ef17e"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E10_RGB_Lab_Gabor_Entropy/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "fecf1ccd4cb9d21118823d4d81a3d2d40c9988aecedfb8333d492ba0e59a2a4e"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E10_RGB_Lab_Gabor_Entropy/training_history.csv",
+      "bytes": 5057,
+      "sha256": "c4b47e48fbe1acc6e87cc2faaa6946a6045a86559ffcad18902cd6d3cf12fea9"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E11_RGB_Lab_nRGB_Texture/training_history.csv",
+      "bytes": 2168,
+      "sha256": "406ce02aa1e1cd0f46415a23881d1b49b0d2cef9b5408e5328927d475c8d620b"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E1_RGB/summary.json",
+      "bytes": 367,
+      "sha256": "8d9770a7e4ed1fc0f2ab8b4c5448ef073da5d30824acedafcd880b3cfda459e4"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E1_RGB/test_class_metrics.csv",
+      "bytes": 315,
+      "sha256": "dba137774bcb73aaa82fa676f6dcca25dea66ec5cfc7b589737b7107313fca24"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E1_RGB/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "d028f6adb7107aa2d42315e065eafb1da8444197b61339c05c01c7e0120ea7bc"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E1_RGB/training_history.csv",
+      "bytes": 3932,
+      "sha256": "27b36824d816c191ebda8ab2e80a7b6e7051077eef61100656a81f4f22bd9631"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E2_Lab/summary.json",
+      "bytes": 366,
+      "sha256": "6e9acfb64eb1ca08fb783a78fdbef4ebdc6c54739b031c35c26a22da640614b9"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E2_Lab/test_class_metrics.csv",
+      "bytes": 314,
+      "sha256": "cad0716157de9230bccdbe51c360d1299a8140048a2b19ae31efef945fd0ce44"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E2_Lab/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "e214c3eb705317c46ef69405abdff98648328dd64835f41e73dd8c876fbf3913"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E2_Lab/training_history.csv",
+      "bytes": 5724,
+      "sha256": "8098f9cc6b6181bfde5a86da899be30c5750c92a27e3f133ee50f4d7bd85d74d"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E3_HSV/summary.json",
+      "bytes": 367,
+      "sha256": "91238d01ba6f37a43e0710a7d526ddfede026117ae65da3b48a45796d1ba043b"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E3_HSV/test_class_metrics.csv",
+      "bytes": 316,
+      "sha256": "6ccb6d03926622852d2801be3f09ed318272b8cfb2faaccc1864f299973d0501"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E3_HSV/test_confusion_matrix.csv",
+      "bytes": 144,
+      "sha256": "a36f5a20b833868c387a432dcbdae8e85d85087ffb5ae5f19664d527510be81d"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E3_HSV/training_history.csv",
+      "bytes": 3176,
+      "sha256": "bd2e849a8b8177b32ad1fbb2bb39261e1982512381cad72f61d0609cf75b8b0f"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E4_nRGB/summary.json",
+      "bytes": 370,
+      "sha256": "f88adcee33cd1faf245f69a21940e178d9fe5f9b0abc44f58374bcd775412768"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E4_nRGB/test_class_metrics.csv",
+      "bytes": 316,
+      "sha256": "dc9079b64676d9336f36258ca5e27f117fee6b26897016867ce2949209a7e159"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E4_nRGB/test_confusion_matrix.csv",
+      "bytes": 142,
+      "sha256": "8f3071dffaeceb5cbe076f8586d978777663fa831c22658b49e021becbd8deff"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E4_nRGB/training_history.csv",
+      "bytes": 7222,
+      "sha256": "3dec715181587974728f4a4fe6650cbb65f418d42c9bfc08d6c54a5f696bc0ff"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E5_RGB_Lab/summary.json",
+      "bytes": 387,
+      "sha256": "ea3e3ed289585ea79295b5d86ccf1a8dd1bcaf52d0f79eb89bb0c11fe06de42a"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E5_RGB_Lab/test_class_metrics.csv",
+      "bytes": 315,
+      "sha256": "21f81c96ef8bad2222419194a2a98943ad11f7d6159300ad1ebe3740c6a7480d"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E5_RGB_Lab/test_confusion_matrix.csv",
+      "bytes": 141,
+      "sha256": "a360e26cb405e290a0c2603927e2104a4e727aab8a20261494f1d091bdd278df"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E5_RGB_Lab/training_history.csv",
+      "bytes": 7596,
+      "sha256": "741210771a8f2b37027bc8f02ac3ba8354c740066fad7d985541156700dbcecd"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E6_RGB_nRGB/summary.json",
+      "bytes": 389,
+      "sha256": "7698e892e08bb417970e9189098fb97f39b94c4ea45acd3d809db0a041e3cb4e"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E6_RGB_nRGB/test_class_metrics.csv",
+      "bytes": 317,
+      "sha256": "7e2989fd314df9a49d171e0ad38f2de4bb60daa492ed16df2de9604f0740da28"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E6_RGB_nRGB/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "152e98b1caaee382c0881b8851d760c089ab8b74c4ea3fff053ecd3d881fe71e"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E6_RGB_nRGB/training_history.csv",
+      "bytes": 5079,
+      "sha256": "5fcea97c4fcae479df3048450e991a15d4e2f99353f28e61cfed76b956fa7824"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E7_RGB_Lab_Gradient/summary.json",
+      "bytes": 422,
+      "sha256": "3ba097bd72b45e47a436e0de9e57fbfbde6211befd28c91bdec8979ba79f6fef"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E7_RGB_Lab_Gradient/test_class_metrics.csv",
+      "bytes": 316,
+      "sha256": "9b7fdb7c64265518f496a566e59501e3fcc1440c1c72f20b484b37795cbc3cf1"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E7_RGB_Lab_Gradient/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "93104a6b1a34d76d63a7841d696d9076e27023f17a793bf69ebcd054ace4e992"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E7_RGB_Lab_Gradient/training_history.csv",
+      "bytes": 5071,
+      "sha256": "a2ddcc0831741c212d30c0405a4896ca1fe8a38b5d3797f2f403d87a954cc888"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E8_RGB_Lab_LBP/summary.json",
+      "bytes": 404,
+      "sha256": "63c4f73b1b41d469b7d248759541399e897e46cae792d1cb6d582f575ca2005c"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E8_RGB_Lab_LBP/test_class_metrics.csv",
+      "bytes": 315,
+      "sha256": "1b4dc0800cb9d6daaea54f24aa64613d3d4ed7c13be2cd3bf31c7ecfcda00857"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E8_RGB_Lab_LBP/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "8945b373686a63c678dd47650b33564b16972a3bf385fbfd3ec170e8fb4d7607"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E8_RGB_Lab_LBP/training_history.csv",
+      "bytes": 6883,
+      "sha256": "837bed0d51e2eeed4eaf8adec2397e7ee64d533a16d1015b7708c404b0df03cb"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E9_RGB_Lab_Entropy/summary.json",
+      "bytes": 419,
+      "sha256": "f19eb4dea8c6e64d29ab99582a2fce3b2b912f900915fb13901131a1f26e6211"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E9_RGB_Lab_Entropy/test_class_metrics.csv",
+      "bytes": 317,
+      "sha256": "6bf47a82bbfa92fdc422eb61a14fa0b1db26204d3c0e43902f2149fa8a132249"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E9_RGB_Lab_Entropy/test_confusion_matrix.csv",
+      "bytes": 143,
+      "sha256": "f1feb49f891f6486c82d38f10926d7955259fbee12191b6791d51081634f3d42"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/E9_RGB_Lab_Entropy/training_history.csv",
+      "bytes": 5077,
+      "sha256": "dbc8ef35dc7696095b800c8adb1299c2e0c084479d855750c8acc9263b451997"
+    },
+    {
+      "path": "Results/InputRepresentation_Selected276/ablation_summary.csv",
+      "bytes": 2075,
+      "sha256": "66b9fdc666a7fa21f1cb2d1dc9f833d90c15f24efdce8a48a6a45002dcb73dda"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/MASTER_EVALUATION_MANIFEST.json",
+      "bytes": 2270,
+      "sha256": "92e06bc268e0bd28f3256a1d7a4edd1a8ca6c57b4921aad204c1d5a0eacb081f"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/MASTER_PUBLICATION_SUMMARY.txt",
+      "bytes": 479,
+      "sha256": "d2896ac658f10d3f584038fb1947d34648075d719447db47799a4cd2ef38a8f9"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Boundary_Interior.csv",
+      "bytes": 595,
+      "sha256": "d7622b05192723d200a3e477dbf35e47055b1396acf10c74a4b8853517eaa196"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Class_Boundary_Interior.csv",
+      "bytes": 1920,
+      "sha256": "87db6ab0f8596fd3a6c4df5983d2c1daf27e6f781761153ad20ca8ab9f6650b6"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Class_Complementarity.csv",
+      "bytes": 660,
+      "sha256": "2922483c24930e8457bf9b72f44840a6ca3d5c1e84c091ba266171613ef68229"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Class_Metrics.csv",
+      "bytes": 1591,
+      "sha256": "d9ee2f61fe0e86a67020ec893ec586702885530152084a1a5f3d26987e824f30"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Confusion_Matrices.csv",
+      "bytes": 2398,
+      "sha256": "2af5067d5371781a325bbaa17ef4bc7c763dc1786dc9daf5f28de2f643a33209"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Entropy_Agreement.csv",
+      "bytes": 531,
+      "sha256": "14b655d5076ac0c7077495691965d94787306bc7dff2857055573399f9281e60"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Oracle_Analysis.csv",
+      "bytes": 372,
+      "sha256": "991d7e4bf14e82a9dc6b02871a2b95a72d182dbfdf768fbefecf8c427f6e77e0"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Overall_Metrics.csv",
+      "bytes": 377,
+      "sha256": "e7557b74a13ab2ee6f98581939228fb26772958a99c74c8f1f7d5d2c9f861d00"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Per_Image_Metrics.csv",
+      "bytes": 9669,
+      "sha256": "534fab62fd432ca1442db1503d98032e851b94716dc1b1e4a2ba87e188b67aca"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Test_Class_Distribution.csv",
+      "bytes": 127,
+      "sha256": "64c7c3119ca8c2be15019cb345ec0579e51a0efadef65a1ba2bfb1a9dc39e94e"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Test_Set_Manifest.csv",
+      "bytes": 30866,
+      "sha256": "0e9e1ea8eb0567b9fc2d0ca13927dd12213d3f9340c024fa7e18526a5b9df114"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Uncertainty_Deciles.csv",
+      "bytes": 5172,
+      "sha256": "e454e0d3ea01da379592ed7311a52b867b57dfe5c2147801cb0a72652e036559"
+    },
+    {
+      "path": "Results/MASTER_FINAL_EVALUATION/Master_Uncertainty_Summary.csv",
+      "bytes": 1190,
+      "sha256": "cc5eecaad1e91c734d2fca642dff3b55093a3050cadb52c3bef59a35648c1995"
+    },
+    {
+      "path": "Results/Publication_Figures/Figure_07_Selected_Cases.csv",
+      "bytes": 1664,
+      "sha256": "02a19066fdc31a53099a6a4fc3151adb2020491c15205ff1e2157f454e477387"
+    },
+    {
+      "path": "Results/ResNet34_Selected276/dataset_split.csv",
+      "bytes": 301680,
+      "sha256": "12727a9b90a60cd96af28367f13c7bf13d3638a91d0143487ac30ad9a4f8c150"
+    },
+    {
+      "path": "Results/ResNet34_Selected276/run_summary.json",
+      "bytes": 531,
+      "sha256": "ef9add632657417040da5d4d8b324f0963880ce6c77768857550e530a08dc777"
+    },
+    {
+      "path": "Results/ResNet34_Selected276/test_class_metrics.csv",
+      "bytes": 316,
+      "sha256": "48aac0cee9355edb6603623fa067f6e433a507eb30bca79b5f8788f0cf7bcb17"
+    },
+    {
+      "path": "Results/ResNet34_Selected276/test_confusion_matrix.csv",
+      "bytes": 141,
+      "sha256": "c2755e85d0ead44d5af3b4b99f1be0e2a39de7f552cac588ea3b1ae1af328c17"
+    },
+    {
+      "path": "Results/ResNet34_Selected276/test_overall_metrics.csv",
+      "bytes": 106,
+      "sha256": "1eef2df6b13964e6abb520009edfbb883c238a9d9edd64f115f2aa10ee7eeee2"
+    },
+    {
+      "path": "Results/ResNet34_Selected276/training_history.csv",
+      "bytes": 9714,
+      "sha256": "00d1d0aabe7059908465054741e4d547fc0568f765e8ac4de2ac840e564ae5f3"
+    },
+    {
+      "path": "Results/dataset_audit_260825_complete/ambiguous_masks.csv",
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "Results/dataset_audit_260825_complete/complete_276_dataset_inventory.csv",
+      "bytes": 233885,
+      "sha256": "a0468e39ac2290b81b794a9cfec685d7a2d508d05cc29911aa29f3fb174e8dac"
+    },
+    {
+      "path": "Results/dataset_audit_260825_complete/complete_276_project_summary.csv",
+      "bytes": 300,
+      "sha256": "da06244eb38dbaec9000780b8a8bf12b422c3d0d1f09b144e1be12bad4c2d34e"
+    },
+    {
+      "path": "Results/dataset_audit_260825_complete/mask_overlap_audit.csv",
+      "bytes": 14035,
+      "sha256": "582c0cc6686e40ef664dd2562d1d0fb5ba2c98cb81bad4bf6550f07175ad09b9"
+    },
+    {
+      "path": "Results/dataset_audit_260825_complete/missing_masks.csv",
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    }
+  ]
+}

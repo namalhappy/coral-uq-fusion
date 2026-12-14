@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+opencv-python
+torch
+torchvision
+timm
+segmentation-models-pytorch
+scikit-learn
+tqdm

@@ -1,0 +1,20 @@
+{
+  "dataset": "data/Selected",
+  "samples": 276,
+  "train_samples": 220,
+  "val_samples": 28,
+  "test_samples": 28,
+  "seed": 42,
+  "classes": [
+    "Coral",
+    "BrownAlgae",
+    "Sand"
+  ],
+  "ignore_index": 255,
+  "best_epoch": 44,
+  "best_val_mIoU": 0.695507987230894,
+  "test_pixel_accuracy": 0.900618894959479,
+  "test_mIoU": 0.8028611892096041,
+  "test_mDice": 0.8890000570499925,
+  "checkpoint": "Models/ResNet34_Selected276/best_unet_resnet34_selected276.pth"
+}

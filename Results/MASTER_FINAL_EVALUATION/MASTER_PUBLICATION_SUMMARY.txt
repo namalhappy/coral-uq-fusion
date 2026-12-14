@@ -1,0 +1,15 @@
+MASTER FINAL EVALUATION
+
+Test images: 28
+Evaluated pixels: 7,295,099
+Ignored pixels: 44,933
+
+ResNet34           Acc=0.9006 mIoU=0.8029 mDice=0.8890
+DINOv3             Acc=0.8912 mIoU=0.7898 mDice=0.8809
+Equal fusion       Acc=0.9046 mIoU=0.8116 mDice=0.8946
+UQ fusion          Acc=0.9049 mIoU=0.8120 mDice=0.8949
+Class-aware gate   Acc=0.9033 mIoU=0.8090 mDice=0.8930
+
+ResNet/DINO disagreement: 8.36%
+Oracle accuracy: 0.9349
+Oracle gain over best individual: 0.0343

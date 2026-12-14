@@ -1,0 +1,14 @@
+{
+  "experiment": "E6_RGB_nRGB",
+  "components": [
+    "rgb",
+    "nrgb"
+  ],
+  "input_channels": 6,
+  "best_epoch": 30,
+  "best_val_mIoU": 0.6823727611149094,
+  "test_accuracy": 0.8852690004618169,
+  "test_mIoU": 0.7799437016720155,
+  "test_mDice": 0.874804211476901,
+  "checkpoint": "Models/InputRepresentation_Selected276/E6_RGB_nRGB/best_model.pth"
+}

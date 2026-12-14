@@ -1,0 +1,15 @@
+{
+  "experiment": "E8_RGB_Lab_LBP",
+  "components": [
+    "rgb",
+    "lab",
+    "lbp"
+  ],
+  "input_channels": 7,
+  "best_epoch": 44,
+  "best_val_mIoU": 0.693007851847662,
+  "test_accuracy": 0.89696712820484,
+  "test_mIoU": 0.7970946592795514,
+  "test_mDice": 0.8853622355292622,
+  "checkpoint": "Models/InputRepresentation_Selected276/E8_RGB_Lab_LBP/best_model.pth"
+}

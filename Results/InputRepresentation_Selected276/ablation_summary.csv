@@ -1,0 +1,11 @@
+experiment,components,input_channels,best_epoch,best_val_mIoU,test_accuracy,test_mIoU,test_mDice,checkpoint
+E1_RGB,['rgb'],3,21,0.6939479362242323,0.8895034872042176,0.7853715183104898,0.8779831929814108,Models/InputRepresentation_Selected276/E1_RGB/best_model.pth
+E2_Lab,['lab'],3,35,0.6885972986149925,0.8960572022394762,0.7951977833111906,0.884142957849885,Models/InputRepresentation_Selected276/E2_Lab/best_model.pth
+E3_HSV,['hsv'],3,15,0.6853614144550789,0.8718556115551002,0.7556758731174101,0.8583592915296547,Models/InputRepresentation_Selected276/E3_HSV/best_model.pth
+E4_nRGB,['nrgb'],3,47,0.6844991229220678,0.8954005970309656,0.7949056365781096,0.8842680613932384,Models/InputRepresentation_Selected276/E4_nRGB/best_model.pth
+E5_RGB_Lab,"['rgb', 'lab']",6,50,0.6968459799662104,0.9022477967742453,0.8052733012978656,0.8905265160840464,Models/InputRepresentation_Selected276/E5_RGB_Lab/best_model.pth
+E6_RGB_nRGB,"['rgb', 'nrgb']",6,30,0.6823727611149094,0.8852690004618169,0.7799437016720155,0.874804211476901,Models/InputRepresentation_Selected276/E6_RGB_nRGB/best_model.pth
+E7_RGB_Lab_Gradient,"['rgb', 'lab', 'gradient']",7,30,0.6929553416826045,0.8828861678230823,0.7734374879100622,0.8699729385050624,Models/InputRepresentation_Selected276/E7_RGB_Lab_Gradient/best_model.pth
+E8_RGB_Lab_LBP,"['rgb', 'lab', 'lbp']",7,44,0.693007851847662,0.89696712820484,0.7970946592795514,0.8853622355292622,Models/InputRepresentation_Selected276/E8_RGB_Lab_LBP/best_model.pth
+E9_RGB_Lab_Entropy,"['rgb', 'lab', 'entropy']",7,30,0.6760003085057287,0.8842389938779446,0.7761753446933962,0.8719001027519712,Models/InputRepresentation_Selected276/E9_RGB_Lab_Entropy/best_model.pth
+E10_RGB_Lab_Gabor_Entropy,"['rgb', 'lab', 'gabor', 'entropy']",11,30,0.6734869469540948,0.8803212951599423,0.7685324863563382,0.8667313378232055,Models/InputRepresentation_Selected276/E10_RGB_Lab_Gabor_Entropy/best_model.pth

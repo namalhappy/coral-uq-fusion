@@ -1,0 +1,13 @@
+{
+  "gate_parameters": 1670,
+  "best_epoch": 1,
+  "best_val_mIoU": 0.781811609996898,
+  "gate_train_samples": 23,
+  "gate_val_samples": 5,
+  "test_samples": 28,
+  "equal_test_mIoU": 0.8116170526039689,
+  "gate_test_mIoU": 0.8090403136332887,
+  "equal_test_accuracy": 0.9045720969653736,
+  "gate_test_accuracy": 0.9033072751994181,
+  "checkpoint": "Models/ClassAwareGate_Selected276/best_class_aware_gate_selected276.pth"
+}

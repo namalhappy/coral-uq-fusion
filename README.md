@@ -4,7 +4,7 @@ Companion repository for **Uncertainty-Guided Fusion of a CNN and a Self-Supervi
 
 Palika Wannawilai, Takashi Nakamura, Namal Rathnayake.
 
-**Status: private release preparation.** Original analysis scripts, fixed split and archived numerical results have been imported. Dataset and checkpoint archives passed integrity checks; frozen-checkpoint GPU inference and cached headline metrics have been reproduced. Redistribution permissions, remaining figure/analysis verification are pending. Full reproduction environment exports are recorded under environment/. Zenodo draft DOI reserved by the depositor: 10.5281/zenodo.25198412 (not published or verified as publicly resolvable).
+**Data and reproducibility artifacts:** Version 1.0.0 is publicly available on [Zenodo](https://doi.org/10.5281/zenodo.25198412). This repository contains the original analysis scripts, fixed split, and archived numerical results. The dataset and checkpoint archives passed integrity checks, and frozen-checkpoint GPU inference reproduced the headline metrics. See [`environment/`](environment/) for the environment exports.
 
 ## Study
 
@@ -32,4 +32,4 @@ All four headline mIoUs were reproduced to four decimal places with the original
 
 ## Release
 
-See [release checklist](docs/release-checklist.md) and [dataset documentation](data/README.md). See the fresh inference audit for tested commands and direct package versions. The reserved Zenodo draft DOI is 10.5281/zenodo.25198412; public access remains pending. Redistribution of imagery, annotations and third-party weights requires appropriate permissions. License selection is pending author approval.
+Download the dataset, model checkpoints, test predictions, and reproducibility source from [Zenodo](https://doi.org/10.5281/zenodo.25198412). See the [dataset documentation](data/README.md) and [fresh inference audit](docs/fresh-inference-20261214.md) for setup and verification. Consult the Zenodo record for the terms that apply to each artifact, including third-party weights.
